@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
+/* Reference-inspired: white canvas, periwinkle / sky / mint, soft enterprise shadows */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --app-bg: #ffffff;
+  --app-bg-mid: #f8fafc;
+  --app-fg: #0f172a;
+  --app-muted: #64748b;
+  --app-surface: #ffffff;
+  --app-surface-soft: #f1f5f9;
+  --app-border: #e2e8f0;
+  --app-accent: #818cf8;
+  --app-accent-hover: #6366f1;
+  --app-accent-fg: #ffffff;
+  --app-heading: #0f172a;
+  --app-eyebrow: #4f46e5;
+  --app-highlight: #d1fae5;
+  --app-highlight-fg: #065f46;
+  --app-warn-bg: #fef9c3;
+  --app-warn-border: #fde047;
+  --app-warn-fg: #854d0e;
+  --app-success-bg: #d1fae5;
+  --app-success-fg: #047857;
+  --app-danger: #f87171;
+  --app-header-bg: rgb(255 255 255 / 0.92);
+  --app-footer-bg: rgb(255 255 255 / 0.9);
+  --app-nav-active: #e0e7ff;
+  --app-nav-active-fg: #3730a3;
+  --app-skeleton: #e2e8f0;
+  --app-wash: #eff6ff;
+  --app-card-shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-app-bg: var(--app-bg);
+  --color-app-bg-mid: var(--app-bg-mid);
+  --color-app-fg: var(--app-fg);
+  --color-app-muted: var(--app-muted);
+  --color-app-surface: var(--app-surface);
+  --color-app-surface-soft: var(--app-surface-soft);
+  --color-app-border: var(--app-border);
+  --color-app-accent: var(--app-accent);
+  --color-app-accent-hover: var(--app-accent-hover);
+  --color-app-accent-fg: var(--app-accent-fg);
+  --color-app-heading: var(--app-heading);
+  --color-app-eyebrow: var(--app-eyebrow);
+  --color-app-highlight: var(--app-highlight);
+  --color-app-highlight-fg: var(--app-highlight-fg);
+  --color-app-warn-bg: var(--app-warn-bg);
+  --color-app-warn-border: var(--app-warn-border);
+  --color-app-warn-fg: var(--app-warn-fg);
+  --color-app-success-bg: var(--app-success-bg);
+  --color-app-success-fg: var(--app-success-fg);
+  --color-app-danger: var(--app-danger);
+  --color-app-header-bg: var(--app-header-bg);
+  --color-app-footer-bg: var(--app-footer-bg);
+  --color-app-nav-active: var(--app-nav-active);
+  --color-app-nav-active-fg: var(--app-nav-active-fg);
+  --color-app-skeleton: var(--app-skeleton);
+  --color-app-wash: var(--app-wash);
+  --shadow-app-card: var(--app-card-shadow);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  color-scheme: light;
+  background-color: #ffffff;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100dvh;
+  min-height: 100vh;
+  background-color: var(--app-bg);
+  color: var(--app-fg);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
 }
